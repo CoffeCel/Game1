@@ -37,7 +37,7 @@ int main(void)
     Model model = LoadModelFromMesh(mesh);
 
     // NOTE: By default each cube is mapped to one part of texture atlas
-    Texture2D texAtlas = LoadTexture("/home/V/Game/ground.png");    // Load map texture
+    Texture2D texAtlas = LoadTexture("/home/V/Game/textures/ground.png");    // Load map exture
     model.materials[0].maps[MATERIAL_MAP_DIFFUSE].texture = texAtlas;    // Set map diffuse texture
 
     Vector3 mapPosition = { -16.0f, 0.0f, -8.0f };          // Set model position
