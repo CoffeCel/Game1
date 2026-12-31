@@ -1,3 +1,3 @@
-# Game
+## Zcore
 
-Experimental survival game using raylib.
+# Experimental survival game using raylib.
